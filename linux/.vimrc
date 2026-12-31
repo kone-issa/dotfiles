@@ -15,7 +15,7 @@ set ignorecase
 set smartcase
 set mouse=a
 set clipboard=unnamedplus
-" theme config
+" Nice theme config
 set termguicolors
 set background=dark
 let g:tokyonight_style = 'storm'
