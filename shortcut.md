@@ -19,7 +19,7 @@ CapsLock tap = Esc. Shift + CapsLock = vrai CapsLock.
 |Win+Fleche haut|Plein ecran|Win pouce, fleche autre main|
 |Alt+F4|Fermer la fenetre|Alt pouce gauche, F4 index gauche|
 |Win+V|Historique presse-papiers|Pouce gauche + index gaucheD|
-|Win+Shift+S|Capture d'une zonef|Win+Shift gauche, S annulaire gauche|
+|Win+Shift+S|Capture d'une zonef|Win+Shift gauche, S majeur gauche|
 |Ctrl+Shift+Esc|Gestionnaire des taches|CapsLock + Shift droit + vrai Esc|
 
 * \[ ] Maitrise
