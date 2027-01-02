@@ -118,3 +118,6 @@ fi
 
 # my fzf alias 
 alias vf='vim $(find . -type f | fzf)'
+
+# fzf : Ctrl+R historique, Ctrl+T fichiers, Alt+C dossiers
+eval "$(fzf --bash)"
