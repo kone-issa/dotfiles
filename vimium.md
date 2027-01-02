@@ -1,7 +1,7 @@
 # Vimium - Brave / Chrome
 
 > Règle d'or : si ça répond pas, **Esc** d'abord (t'es sûrement dans un champ de texte), puis **Ctrl+R** si l'onglet était ouvert avant l'install.
-> Ne marche pas sur les pages `brave://` ni le nouvel onglet.
+> Ne marche pas sur les pages `brave://` ni le nouvel onglet. 
 
 ## Se déplacer dans la page
 - `j` / `k` : descendre / monter
