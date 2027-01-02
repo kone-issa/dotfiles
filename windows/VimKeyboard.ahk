@@ -76,3 +76,33 @@ enterAsCtrl := false
     enterDownTime := 0
     enterAsCtrl := false
 }
+
+; ============================================
+; Alt gauche + hjkl = fleches
+; Alt gauche + u / i = Home / End
+; Alt gauche + n / m = PageUp / PageDown
+; ============================================
+
+; ============================================
+; Alt gauche + hjkl = fleches
+; Shift et Ctrl passent, Alt non
+; ============================================
+
+ArrowKey(key)
+{
+    mods := ""
+    if GetKeyState("Ctrl", "P")
+        mods .= "^"
+    if GetKeyState("Shift", "P")
+        mods .= "+"
+    Send mods "{" key "}"
+}
+
+LAlt & h::ArrowKey("Left")
+LAlt & j::ArrowKey("Down")
+LAlt & k::ArrowKey("Up")
+LAlt & l::ArrowKey("Right")
+LAlt & u::ArrowKey("Home")
+LAlt & i::ArrowKey("End")
+LAlt & n::ArrowKey("PgUp")
+LAlt & m::ArrowKey("PgDn")
